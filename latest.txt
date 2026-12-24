@@ -1,0 +1,4 @@
+code=3
+shell=3
+zip=cien-3.zip
+sig=V7LTH3A1Pm6Tgr/5uA62Ei1NomrJpQ330fj2jyYoZxGehsYAnKQviz7irx2QjHXFvGecpiozwoO6c/+ZfZou6PVNEQ/pxKWpv8ZgWZBqasvCrneRaPlC++IRwEepnnBsANrvC/caV2IE8wfCbUSMn4lhFPkcvZyc4z45zKaH2iYBdnwCEswlN/CO0yKVf1iQgQz7OmZ5x00kmR0wIOldtMdHKqnxCzym/Jgi6aoeG7u2qHq/PtKfhRUh+RnBbaxdyldRfqQI6xA7cUFPNr0sZcEzQFCkOCyfF3HZTpsqdSRcFMF/TWNo6V67wFJ7hEqHOevS4z/n4jG7YBRH925UFQ==
